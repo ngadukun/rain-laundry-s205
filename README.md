@@ -1,8 +1,8 @@
 # One Image: Rain Starts the Second the Laundry Goes Out
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
-[![GitHub repo](https://img.shields.io/badge/GitHub-rain--laundry--s205-181717?logo=github)](https://github.com/ngadukun/rain-laundry-s205)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/ngadukun/rain-laundry-s205/blob/main/LICENSE)
+[![make.fun bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/ngadukun/rain-laundry-s205/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/ngadukun/rain-laundry-s205/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
 
 A single 1024×1024 image of the oldest law of laundry: the sky is sunny,
 the yard is dry, the sun is smiling — and one grumpy dark cloud has parked
